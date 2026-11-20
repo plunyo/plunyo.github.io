@@ -2,117 +2,140 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3efe7">
-  <title>Treble — an unofficial archive</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171915">
+  <meta name="description" content="The Treble Collection — an unofficial archive of photographs, recorded statements and a soundtrack.">
+  <title>The Treble Collection — Issue 01</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="wordmark" href="#top">T / ARCHIVE</a>
-    <span class="top-note">A VERY UNOFFICIAL DOCUMENT</span>
-    <a class="top-link" href="#quotes">THE QUOTES <span>↘</span></a>
-  </header>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="progress"><span id="progress-bar"></span></div>
+  <nav class="nav">
+    <a class="brand" href="#top"><span class="brand-mark">T.</span><span>THE TREBLE<br>COLLECTION</span></a>
+    <div class="nav-links">
+      <a href="#photographs">PHOTOGRAPHS</a><a href="#statements">STATEMENTS</a><a href="#soundtrack">SOUNDTRACK</a>
+    </div>
+    <a class="nav-index" href="#colophon">VOL. 01 <span>↗</span></a>
+  </nav>
 
   <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> PERSONAL FILE · EST. 2026</p>
-        <h1>the treble<br><em>collection.</em></h1>
-        <p class="intro">Photographs, recorded statements, questionable lore and a soundtrack. An affectionate archive of one particularly quotable human.</p>
-        <a class="text-link" href="#gallery">ENTER THE ARCHIVE <span>↓</span></a>
+    <section class="cover">
+      <div class="cover-top"><span>AN UNOFFICIAL DOCUMENT</span><span>ISSUE NO. 001 / 2026</span></div>
+      <div class="cover-grid">
+        <div class="cover-copy">
+          <p class="kicker"><i></i> A STUDY IN TREBLE</p>
+          <h1>the<br>treble<br><em>collection.</em></h1>
+          <p class="cover-desc">A living archive of photographs, memorable statements, and the songs that belong somewhere in the background.</p>
+          <a class="enter-link" href="#photographs"><span class="enter-icon">↓</span> EXPLORE THE ARCHIVE</a>
+          <div class="cover-meta"><span>10 PHOTOGRAPHS</span><span>05 QUOTED MOMENTS</span><span>05 PLAYLISTS</span></div>
+        </div>
+        <div class="cover-art">
+          <div class="photo-frame frame-back"><img src="media/treble-08.png" alt="Treble playing pool"></div>
+          <div class="photo-frame frame-front"><img src="media/treble-01.png" alt="Treble sitting with a friend"><span class="frame-label">FIG. 001 — THE SUBJECT</span></div>
+          <div class="round-stamp"><span>THE</span><b>T.</b><span>ARCHIVE</span></div>
+          <span class="side-note">A SMALL COLLECTION OF VERY SPECIFIC MEMORIES</span>
+        </div>
       </div>
-      <figure class="hero-photo">
-        <img src="media/treble-01.png" alt="Treble and a friend sitting together">
-        <figcaption><span>FIG. 01</span> caught in the wild · undated</figcaption>
-      </figure>
-      <div class="hero-stamp">ISSUE<br><b>01</b><br>2026</div>
+      <div class="cover-bottom"><span>COMPILED WITH AFFECTION & QUESTIONABLE EDITORIAL OVERSIGHT</span><span>SCROLL TO BEGIN ↓</span></div>
     </section>
 
-    <section class="ticker" aria-label="Archive description">
-      <div>THE TREBLE FILE <span>✳</span> PHOTOGRAPHIC EVIDENCE <span>✳</span> QUOTABLE MOMENTS <span>✳</span> THE TREBLE FILE <span>✳</span> PHOTOGRAPHIC EVIDENCE <span>✳</span> QUOTABLE MOMENTS <span>✳</span></div>
+    <div class="ticker" aria-hidden="true"><div>THE TREBLE COLLECTION <b>✳</b> A PHOTOGRAPHIC RECORD <b>✳</b> QUOTABLE MOMENTS <b>✳</b> THE TREBLE COLLECTION <b>✳</b> A PHOTOGRAPHIC RECORD <b>✳</b> QUOTABLE MOMENTS <b>✳</b></div></div>
+
+    <section class="chapter photo-chapter" id="photographs">
+      <div class="chapter-head">
+        <div><p class="eyebrow">01 / THE VISUAL RECORD</p><h2>In good <em>company.</em></h2></div>
+        <div class="chapter-note"><span class="big-number">10</span><p>photographs<br>selected for the archive</p></div>
+      </div>
+      <p class="chapter-intro">A collection of moments, places, expressions and other photographic evidence. Select a frame to inspect it properly.</p>
+      <div class="gallery">
+        <button class="shot shot-a" data-index="0"><img src="media/treble-01.png" alt="Treble with a friend"><span class="shot-caption"><b>01</b> THE DUO <i>↗</i></span></button>
+        <button class="shot shot-b" data-index="1"><img src="media/treble-02.png" alt="Treble looking at a phone"><span class="shot-caption"><b>02</b> PHONE BUSINESS <i>↗</i></span></button>
+        <button class="shot shot-c" data-index="2"><img src="media/treble-03.png" alt="Treble sitting indoors"><span class="shot-caption"><b>03</b> CANDID STUDY <i>↗</i></span></button>
+        <button class="shot shot-d" data-index="3"><img src="media/treble-04.png" alt="Treble making a heart with her hands"><span class="shot-caption"><b>04</b> HANDS ON <i>↗</i></span></button>
+        <button class="shot shot-e" data-index="4"><img src="media/treble-05.png" alt="Treble on stage beside a microphone"><span class="shot-caption"><b>05</b> ON THE RECORD <i>↗</i></span></button>
+        <button class="shot shot-f" data-index="5"><img src="media/treble-06.png" alt="Treble smiling"><span class="shot-caption"><b>06</b> A RARE SMILE <i>↗</i></span></button>
+        <button class="shot shot-g" data-index="6"><img src="media/treble-07.png" alt="Treble relaxing on the grass"><span class="shot-caption"><b>07</b> INTERMISSION <i>↗</i></span></button>
+        <button class="shot shot-h" data-index="7"><img src="media/treble-08.png" alt="Treble playing pool"><span class="shot-caption"><b>08</b> COMPETITIVE ERA <i>↗</i></span></button>
+        <button class="shot shot-i" data-index="8"><img src="media/treble-09.png" alt="Treble at a bus stop"><span class="shot-caption"><b>09</b> ON THE MOVE <i>↗</i></span></button>
+        <button class="shot shot-j" data-index="9"><img src="media/treble-10.png" alt="Treble outdoors"><span class="shot-caption"><b>10</b> OUTDOORS, APPARENTLY <i>↗</i></span></button>
+      </div>
+      <div class="gallery-footer"><span>END OF VISUAL RECORD</span><span>01 — 10 / 10</span></div>
     </section>
 
-    <section class="section gallery-section" id="gallery">
-      <div class="section-head">
-        <div><p class="eyebrow">01 / VISUAL RECORD</p><h2>Seen in the wild.</h2></div>
-        <p class="section-aside">A small selection of photographic evidence.<br>Tap any image to have a closer look.</p>
-      </div>
-      <div class="photo-grid">
-        <button class="photo p1" data-full="media/treble-01.png" aria-label="View photograph 1"><img src="media/treble-01.png" alt="Treble with a friend"><span>01 / the duo</span></button>
-        <button class="photo p2" data-full="media/treble-02.png" aria-label="View photograph 2"><img src="media/treble-02.png" alt="Treble looking at a phone"><span>02 / phone business</span></button>
-        <button class="photo p3" data-full="media/treble-03.png" aria-label="View photograph 3"><img src="media/treble-03.png" alt="Treble sitting indoors"><span>03 / candid</span></button>
-        <button class="photo p4" data-full="media/treble-04.png" aria-label="View photograph 4"><img src="media/treble-04.png" alt="Treble making a heart shape with her hands"><span>04 / evidence of joy</span></button>
-        <button class="photo p5" data-full="media/treble-05.png" aria-label="View photograph 5"><img src="media/treble-05.png" alt="Treble on stage beside a microphone"><span>05 / on the record</span></button>
-        <button class="photo p6" data-full="media/treble-06.png" aria-label="View photograph 6"><img src="media/treble-06.png" alt="Treble smiling"><span>06 / caught smiling</span></button>
-        <button class="photo p7" data-full="media/treble-07.png" aria-label="View photograph 7"><img src="media/treble-07.png" alt="Treble relaxing on the grass"><span>07 / intermission</span></button>
-        <button class="photo p8" data-full="media/treble-08.png" aria-label="View photograph 8"><img src="media/treble-08.png" alt="Treble playing pool"><span>08 / serious competition</span></button>
-        <button class="photo p9" data-full="media/treble-09.png" aria-label="View photograph 9"><img src="media/treble-09.png" alt="Treble at a bus stop"><span>09 / on the move</span></button>
-        <button class="photo p10" data-full="media/treble-10.png" aria-label="View photograph 10"><img src="media/treble-10.png" alt="Treble outdoors"><span>10 / final evidence</span></button>
-      </div>
-    </section>
-
-    <section class="quote-section" id="quotes">
-      <div class="section-head">
-        <div><p class="eyebrow">02 / THE QUOTE DEPARTMENT</p><h2>Statements on record.</h2></div>
-        <p class="section-aside">Ranked from most iconic to least fit for a publicist's approval. All supplied as out-of-context quotes; context is not available.</p>
-      </div>
-      <div class="quote-list">
-        <article class="quote-card featured">
-          <div class="quote-meta"><span>01 — TOP OF THE CHART</span><time>11 NOV 2026</time></div>
-          <blockquote>“i NEED some grapes”</blockquote>
-          <div class="quote-foot"><span>— TREBLE</span><span class="quote-tag">A CLEAR PRIORITY</span></div>
-        </article>
-        <article class="quote-card">
-          <div class="quote-meta"><span>02 — EMOTIONAL RANGE</span><time>17 JUN 2026</time></div>
-          <blockquote>“can my parents be one of my bestest friends”</blockquote>
-          <div class="quote-foot"><span>— TREBLE, LONELY DIGGA</span><span class="quote-tag">SINCERE MOMENT</span></div>
-        </article>
-        <article class="quote-card">
-          <div class="quote-meta"><span>03 — QUESTIONABLE DELIVERY</span><time>01 NOV 2026</time></div>
-          <blockquote>“this fucking indian is stupid”</blockquote>
-          <div class="quote-foot"><span>— TREBLE</span><span class="quote-tag">CONTEXT MISSING</span></div>
-        </article>
-        <article class="quote-card caution">
-          <div class="quote-meta"><span>04 — PUBLICIST REQUIRED</span><time>05 OCT 2026</time></div>
-          <blockquote>“trans women arent women because they dont have a vagina”</blockquote>
-          <div class="quote-foot"><span>— TREBLE</span><span class="quote-tag">DISPUTED TAKE</span></div>
-        </article>
-        <article class="quote-card caution">
-          <div class="quote-meta"><span>05 — THE PR TEAM HAS LEFT</span><time>10 APR 2026</time></div>
-          <blockquote>“i hate people of color”</blockquote>
-          <div class="quote-foot"><span>— TREBLE</span><span class="quote-tag">NOT AN ENDORSEMENT</span></div>
-        </article>
-      </div>
-      <p class="editor-note">EDITOR'S NOTE — These lines were supplied as out-of-context quotes for a private birthday archive. They are not verified transcripts, and the discriminatory statements are displayed as attributed material, not as views endorsed by this site.</p>
-    </section>
-
-    <section class="music-section" id="music">
-      <div class="section-head">
-        <div><p class="eyebrow">03 / SOUNDTRACK</p><h2>Treble on shuffle.</h2></div>
-        <p class="section-aside">Five listening files. Open in Spotify.</p>
-      </div>
-      <div class="playlist-list">
-        <a href="https://open.spotify.com/playlist/0L2rolRWsS76YrRrg1KlHi?si=8c266605bbb34252" target="_blank" rel="noopener"><span>01</span><b>Listening file no. 01</b><small>OPEN SPOTIFY ↗</small></a>
-        <a href="https://open.spotify.com/playlist/1h3qHAu5URZMWdZVyJ0XXb?si=d6a392b9198f425d" target="_blank" rel="noopener"><span>02</span><b>Listening file no. 02</b><small>OPEN SPOTIFY ↗</small></a>
-        <a href="https://open.spotify.com/playlist/4RYFvH744w2mR3ohEIG8im?si=1ca6dcd3bf6e4b7d" target="_blank" rel="noopener"><span>03</span><b>Listening file no. 03</b><small>OPEN SPOTIFY ↗</small></a>
-        <a href="https://open.spotify.com/playlist/1cxV3LRfczw7BYajIBDwbo?si=78afe58ae14f4650" target="_blank" rel="noopener"><span>04</span><b>Listening file no. 04</b><small>OPEN SPOTIFY ↗</small></a>
-        <a href="https://open.spotify.com/playlist/6Eb7LCPabsixsawPwGbXEI?si=d9365088e4bf43f6" target="_blank" rel="noopener"><span>05</span><b>Listening file no. 05</b><small>OPEN SPOTIFY ↗</small></a>
+    <section class="quote-chapter" id="statements">
+      <div class="quote-inner">
+        <div class="chapter-head light-head">
+          <div><p class="eyebrow">02 / RECORDED STATEMENTS</p><h2>For the <em>record.</em></h2></div>
+          <div class="chapter-note"><span class="big-number">05</span><p>quotes entered<br>into evidence</p></div>
+        </div>
+        <div class="quote-intro-row"><p>Ranked from best to least best, according to the highly scientific editorial board (one person).</p><button id="shuffle-quote" class="shuffle">SHUFFLE THE EVIDENCE ↻</button></div>
+        <div class="quote-stack" id="quote-stack">
+          <article class="quote-item top-quote" data-rank="1">
+            <div class="quote-topline"><span>NO. 01 / THE PEOPLE'S CHAMPION</span><time>11 NOV 2026</time></div>
+            <blockquote>“i NEED some grapes”</blockquote>
+            <div class="quote-bottomline"><span>— TREBLE</span><span class="quote-verdict">A CLEAR PRIORITY</span></div>
+          </article>
+          <article class="quote-item" data-rank="2">
+            <div class="quote-topline"><span>NO. 02 / A MOMENT OF VULNERABILITY</span><time>17 JUN 2026</time></div>
+            <blockquote>“can my parents be one of my bestest friends”</blockquote>
+            <div class="quote-bottomline"><span>— TREBLE, LONELY DIGGA</span><span class="quote-verdict">GENUINELY SWEET</span></div>
+          </article>
+          <article class="quote-item" data-rank="3">
+            <div class="quote-topline"><span>NO. 03 / CUSTOMER SERVICE ENERGY</span><time>01 NOV 2026</time></div>
+            <blockquote>“this fucking indian is stupid”</blockquote>
+            <div class="quote-bottomline"><span>— TREBLE</span><span class="quote-verdict">CONTEXT NOT SUPPLIED</span></div>
+          </article>
+          <article class="quote-item caution" data-rank="4">
+            <div class="quote-topline"><span>NO. 04 / PUBLICIST ON LINE ONE</span><time>05 OCT 2026</time></div>
+            <blockquote>“trans women arent women because they dont have a vagina”</blockquote>
+            <div class="quote-bottomline"><span>— TREBLE</span><span class="quote-verdict">DISPUTED TAKE</span></div>
+          </article>
+          <article class="quote-item caution" data-rank="5">
+            <div class="quote-topline"><span>NO. 05 / THE PR TEAM HAS RESIGNED</span><time>10 APR 2026</time></div>
+            <blockquote>“i hate people of color”</blockquote>
+            <div class="quote-bottomline"><span>— TREBLE</span><span class="quote-verdict">NOT AN ENDORSEMENT</span></div>
+          </article>
+        </div>
+        <p class="quote-disclaimer">EDITORIAL NOTE — These are user-supplied, out-of-context quotations, not independently verified transcripts. Discriminatory statements are shown as attributed material for this private archive, not endorsed by the site.</p>
       </div>
     </section>
 
-    <footer>
-      <div class="footer-mark">T.</div>
-      <p>THE TREBLE COLLECTION<br><span>MADE WITH QUESTIONABLE AMOUNTS OF EVIDENCE.</span></p>
-      <a href="#top">BACK TO TOP ↑</a>
-    </footer>
+    <section class="music-chapter chapter" id="soundtrack">
+      <div class="chapter-head">
+        <div><p class="eyebrow">03 / THE SOUNDTRACK</p><h2>Listen like <em>Treble.</em></h2></div>
+        <div class="chapter-note"><span class="big-number">05</span><p>playlists<br>for the file</p></div>
+      </div>
+      <p class="chapter-intro">Five playlists. Five little portals into the soundtrack. Open one and let Spotify do its thing.</p>
+      <div class="playlist-grid">
+        <a class="playlist-card pc-one" href="https://open.spotify.com/playlist/0L2rolRWsS76YrRrg1KlHi?si=8c266605bbb34252" target="_blank" rel="noopener"><span class="playlist-index">LISTENING FILE / 01</span><span class="disc">♫</span><b>Playlist<br>no. 01</b><span class="open-playlist">OPEN IN SPOTIFY ↗</span></a>
+        <a class="playlist-card pc-two" href="https://open.spotify.com/playlist/1h3qHAu5URZMWdZVyJ0XXb?si=d6a392b9198f425d" target="_blank" rel="noopener"><span class="playlist-index">LISTENING FILE / 02</span><span class="disc">♫</span><b>Playlist<br>no. 02</b><span class="open-playlist">OPEN IN SPOTIFY ↗</span></a>
+        <a class="playlist-card pc-three" href="https://open.spotify.com/playlist/4RYFvH744w2mR3ohEIG8im?si=1ca6dcd3bf6e4b7d" target="_blank" rel="noopener"><span class="playlist-index">LISTENING FILE / 03</span><span class="disc">♫</span><b>Playlist<br>no. 03</b><span class="open-playlist">OPEN IN SPOTIFY ↗</span></a>
+        <a class="playlist-card pc-four" href="https://open.spotify.com/playlist/1cxV3LRfczw7BYajIBDwbo?si=78afe58ae14f4650" target="_blank" rel="noopener"><span class="playlist-index">LISTENING FILE / 04</span><span class="disc">♫</span><b>Playlist<br>no. 04</b><span class="open-playlist">OPEN IN SPOTIFY ↗</span></a>
+        <a class="playlist-card pc-five" href="https://open.spotify.com/playlist/6Eb7LCPabsixsawPwGbXEI?si=d9365088e4bf43f6" target="_blank" rel="noopener"><span class="playlist-index">LISTENING FILE / 05</span><span class="disc">♫</span><b>Playlist<br>no. 05</b><span class="open-playlist">OPEN IN SPOTIFY ↗</span></a>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">END OF ISSUE 001</p>
+      <h2>That's the<br><em>whole story.</em></h2>
+      <p>For now, anyway.</p>
+      <a href="#top" class="back-top">RETURN TO THE COVER ↑</a>
+    </section>
   </main>
 
-  <dialog id="lightbox"><button class="close" aria-label="Close image">×</button><img id="lightbox-image" alt=""></dialog>
+  <footer id="colophon"><div class="footer-left"><span class="footer-logo">T.</span><span>THE TREBLE COLLECTION<br>AN UNOFFICIAL ARCHIVE</span></div><span class="footer-mid">COMPILED NOVEMBER 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
+
+  <dialog id="viewer" class="viewer">
+    <button class="viewer-close" aria-label="Close viewer">×</button>
+    <button class="viewer-prev" aria-label="Previous photo">←</button>
+    <figure><img id="viewer-image" src="" alt=""><figcaption id="viewer-caption"></figcaption></figure>
+    <button class="viewer-next" aria-label="Next photo">→</button>
+    <div class="viewer-count" id="viewer-count"></div>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,17 +1,24 @@
-THE TREBLE COLLECTION
+THE TREBLE COLLECTION — DELUXE EDITION
 
-Open index.html in a browser to preview.
+Open index.html to preview locally.
 
-Files:
-- index.html: page content
-- style.css: visual design
-- script.js: photo lightbox
-- media/: the 10 supplied photographs
+FEATURES
+- bespoke dark editorial cover
+- responsive collage of all 10 supplied photographs
+- full-screen photo viewer with previous/next controls and keyboard arrows
+- ranked quote archive with shuffle interaction
+- five Spotify playlist links
+- animated ticker and scroll progress indicator
+- mobile layout and reduced-motion support
 
-The Spotify links are included. Google Fonts are loaded online, so the typography falls back to system fonts if offline.
+CUSTOMISATION
+- Edit text and dates in index.html.
+- Replace photographs in media/ while keeping the filenames.
+- Edit colours and layout in style.css.
+- Edit photo captions and interactions in script.js.
 
-To publish:
-Upload the entire treble-archive folder to a static host such as Netlify, Cloudflare Pages, or GitHub Pages. Keep the media folder alongside index.html.
+PUBLISHING
+Upload the entire folder to a static host. Keep index.html, style.css, script.js and media/ together.
 
-Privacy note:
-This is a static site. Anyone with the published URL can view the photos and quotes. Do not publish it publicly unless Treble is comfortable with the photos and quoted material being shared.
+PRIVACY
+This is a static website. Anyone with its public URL can view the photographs and attributed quotations. Get Treble's agreement before publishing or sharing it widely. The quotations were supplied out of context and are not independently verified.
